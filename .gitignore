@@ -1,0 +1,25 @@
+# Maven / Java
+/target/
+/.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+/.idea/
+*.iml
+*.class
+*.log
+bin/
+build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary
+*.tmp
